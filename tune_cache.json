@@ -1,0 +1,79 @@
+{
+ "NVIDIA_GeForce_RTX_5080|float64|sim|ej|4023x4023": {
+  "ty": 8,
+  "tx": 64,
+  "occ": 4,
+  "pre": 1,
+  "us": 1126.3488054275513
+ },
+ "NVIDIA_GeForce_RTX_5080|float64|sim|kxhx|4022x4023": {
+  "ty": 8,
+  "tx": 64,
+  "occ": null,
+  "pre": 0,
+  "us": 951.9039988517761
+ },
+ "NVIDIA_GeForce_RTX_5080|float64|sim|kyhy|4023x4022": {
+  "ty": 8,
+  "tx": 128,
+  "occ": 4,
+  "pre": 0,
+  "us": 936.0832095146179
+ },
+ "NVIDIA_GeForce_RTX_5080|float32|sim|ej|4023x4023": {
+  "ty": 8,
+  "tx": 64,
+  "occ": 4,
+  "pre": 0,
+  "us": 506.48319721221924
+ },
+ "NVIDIA_GeForce_RTX_5080|float32|sim|kxhx|4022x4023": {
+  "ty": 8,
+  "tx": 64,
+  "occ": null,
+  "pre": 0,
+  "us": 485.8175992965698
+ },
+ "NVIDIA_GeForce_RTX_5080|float32|sim|kyhy|4023x4022": {
+  "ty": 8,
+  "tx": 64,
+  "occ": null,
+  "pre": 0,
+  "us": 493.7088072299957
+ },
+ "NVIDIA_GeForce_RTX_5080|float64|sim|ej|1023x1023": {
+  "ty": 4,
+  "tx": 128,
+  "occ": 8,
+  "pre": 0,
+  "ncta": 1,
+  "us": 81.53173526128134
+ },
+ "NVIDIA_GeForce_RTX_5080|float64|sim|kxhx|1022x1023": {
+  "ty": 8,
+  "tx": 128,
+  "occ": null,
+  "pre": 0,
+  "ncta": 1,
+  "us": 78.3936008810997
+ },
+ "NVIDIA_GeForce_RTX_5080|float64|sim|kyhy|1023x1022": {
+  "ty": 4,
+  "tx": 128,
+  "occ": null,
+  "pre": 1,
+  "ncta": 1,
+  "us": 77.59900610148922
+ },
+ "NVIDIA_GeForce_RTX_5080|float64|sim|kh|1023x1023": {
+  "ty": 4,
+  "tx": 128,
+  "occ": null,
+  "pre": 0,
+  "ncta": 1,
+  "us": 136.19840145111084
+ },
+ "NVIDIA_GeForce_RTX_5080|float64|sim|plan|1023x1023": {
+  "plan": "fused"
+ }
+}
